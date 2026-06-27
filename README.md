@@ -53,6 +53,7 @@
 #### Monitoring
 
 - [Observability for LLMs](https://www.honeycomb.io/llm)
+- [Tuning Engines](https://www.tuningengines.com) - OpenAI-compatible control plane for tracing model, agent, MCP, and skill activity with policy, approval, usage, and cost controls.
 
 #### Output structuring
 
@@ -132,6 +133,8 @@
 
 #### APIs
 
+- [Tuning Engines](https://www.tuningengines.com) - Governed OpenAI-compatible endpoint for routing, trace capture, policy checks, approvals, and multi-runtime integration.
+
 #### Deployment
 
 - [Text-Generation-Inference(TGI)](https://github.com/huggingface/text-generation-inference)
@@ -184,4 +187,3 @@
 
 - [render ui with llm](https://github.com/wandb/openui)
 - [Langhain - Langsmith](https://www.langchain.com/langsmith)
-
