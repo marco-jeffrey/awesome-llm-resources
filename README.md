@@ -27,6 +27,8 @@
 #### Models
 
 - [Llama 3 from scratch notebook](https://github.com/naklecha/llama3-from-scratch/tree/main)
+- [nanobrain — train your own LLM from scratch](https://github.com/Agarwalrishu13/nanobrain): hand-written Llama-2 transformer + self-trained BPE tokenizer, exports to a custom C engine; full public training log
+- [nanollama.c — a complete LLM inference engine in ~1,400 lines of C](https://github.com/Agarwalrishu13/nanollama.c): dependency-free, with thread pool, int8 quantization, and CI on all three platforms
 
 ## Fine-Tuning
 
